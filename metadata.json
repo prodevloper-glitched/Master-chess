@@ -1,0 +1,5 @@
+{
+  "name": "Master Chess",
+  "description": "A functional chess game with two modes: Player vs. Computer (easy, medium, hard) and Two Players, built with React and Tailwind CSS, featuring clear piece coloring and subtle sound effects.",
+  "requestFramePermissions": []
+}
